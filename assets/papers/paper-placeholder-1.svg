@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <rect width="640" height="380" rx="6" fill="#0b0c10"/>
+  <path d="M0 95 H640 M0 190 H640 M0 285 H640 M160 0 V380 M320 0 V380 M480 0 V380" stroke="#ff6b2c" stroke-opacity="0.05" stroke-width="1"/>
+  <rect x="22" y="22" width="596" height="336" rx="4" stroke="#cbd5e1" stroke-opacity="0.22" stroke-width="1.3" stroke-dasharray="6 5" fill="#101116" fill-opacity="0.82"/>
+  <!-- Left Module -->
+  <rect x="64" y="122" width="124" height="116" rx="4" fill="#14161e" stroke="#cbd5e1" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="86" y="150" width="80" height="11" rx="2" fill="#cbd5e1" fill-opacity="0.72"/>
+  <rect x="86" y="174" width="56" height="9" rx="2" fill="#3f4654"/>
+  <rect x="86" y="196" width="68" height="9" rx="2" fill="#3f4654"/>
+  <!-- Arrow 1 -->
+  <path d="M202 180 H248 M240 172 L250 180 L240 188" stroke="#ff6b2c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Center Core -->
+  <rect x="258" y="96" width="136" height="168" rx="4" fill="#181519" stroke="#ff6b2c" stroke-opacity="0.88" stroke-width="1.7"/>
+  <rect x="280" y="126" width="92" height="34" rx="3" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.82" stroke-width="1.2"/>
+  <rect x="280" y="176" width="92" height="34" rx="3" fill="#ff6b2c" fill-opacity="0.16" stroke="#ff8a54" stroke-opacity="0.78" stroke-width="1.2"/>
+  <rect x="296" y="226" width="60" height="9" rx="2" fill="#525866"/>
+  <!-- Arrow 2 -->
+  <path d="M408 180 H454 M446 172 L456 180 L446 188" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right Output -->
+  <rect x="464" y="122" width="112" height="116" rx="4" fill="#14161e" stroke="#ff6b2c" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="520" cy="172" r="24" fill="#0b0c10" stroke="#cbd5e1" stroke-opacity="0.75" stroke-width="1.8"/>
+  <path d="M510 172 L517 179 L531 164" stroke="#facc15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="324" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6c727f">// FRAMEWORK DIAGRAM PLACEHOLDER · REPLACE IN assets/papers/</text>
+</svg>

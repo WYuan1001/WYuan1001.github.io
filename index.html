@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" id="meta-theme-color" content="#070709">
+  <title>Yuan Wang (汪远)</title>
+  <meta name="description" id="meta-description" content="Personal academic homepage.">
+  <link rel="icon" type="image/jpeg" id="site-favicon" href="assets/avatar.jpg">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('site-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+          var mc = document.getElementById('meta-theme-color');
+          if (mc) mc.setAttribute('content', saved === 'light' ? '#FAFBFD' : '#070709');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Minimal Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" id="brand-link" aria-label="Home">
+        <span class="brand-avatar-wrap">
+          <img class="brand-avatar" id="brand-avatar" src="assets/avatar-sketch-placeholder.svg" alt="" width="36" height="36">
+          <span class="brand-greeting" id="brand-greeting" role="status" aria-live="polite"></span>
+        </span>
+        <span class="brand-name" id="brand-name">Your Name</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#honors-services">Honors &amp; Services</a>
+        </nav>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false" title="Switch light / dark theme">
+          <span class="theme-toggle-icon" aria-hidden="true">
+            <svg class="icon-sun" viewBox="0 0 20 20" width="15" height="15" fill="none">
+              <circle cx="10" cy="10" r="3.6" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 2.2 V4.2 M10 15.8 V17.8 M2.2 10 H4.2 M15.8 10 H17.8 M4.5 4.5 L5.9 5.9 M14.1 14.1 L15.5 15.5 M15.5 4.5 L14.1 5.9 M5.9 14.1 L4.5 15.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 20 20" width="15" height="15" fill="none">
+              <path d="M15.8 12.2 A6.2 6.2 0 0 1 7.8 4.2 A6.4 6.4 0 1 0 15.8 12.2 Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="theme-toggle-label" id="theme-toggle-label">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / Bio -->
+    <section class="hero wrap">
+      <div class="hero-header">
+        <p class="kicker" id="hero-kicker"></p>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-title"></h1>
+          <div id="hero-bio-container"></div>
+        </div>
+
+        <!-- Portrait + Profile Links -->
+        <aside class="hero-aside">
+          <div class="portrait-wrap">
+            <figure class="portrait-frame">
+              <img id="hero-portrait" src="assets/avatar-placeholder.svg" alt="Portrait" width="200" height="200" loading="eager">
+            </figure>
+          </div>
+
+          <div class="profile-links" aria-label="Contact and academic profiles">
+            <button type="button" class="email-copy-btn" id="hero-email-btn" data-copy="" aria-label="Copy email address">
+              <svg viewBox="0 0 22 22" width="16" height="16" fill="none" aria-hidden="true">
+                <rect x="2.6" y="4.8" width="16.8" height="12.4" rx="2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3.5 6.4 L11 11.7 L18.5 6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="email-text" id="hero-email-text">your.email@example.com</span>
+              <svg class="copy-icon" viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true">
+                <rect x="7" y="7" width="9.5" height="9.5" rx="1.4" stroke="currentColor" stroke-width="1.45"/>
+                <path d="M5.2 13 C4.2 13 3.5 12.3 3.5 11.3 L3.5 5.2 C3.5 4.2 4.2 3.5 5.2 3.5 L11.3 3.5 C12.3 3.5 13 4.2 13 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <div class="social-row" id="hero-social-row"></div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Cyber Terminal Research Vision Callout -->
+      <aside class="vision-callout" id="vision-callout" aria-label="Research Vision">
+        <span class="vision-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <path d="M14 4.2 C9.6 4.2 6.8 7.5 7 11.4 C7.1 14 8.7 15.6 9.8 17.5 C10.4 18.6 10.7 19.6 10.8 20.5 L17.3 20.4 C17.5 19.4 17.8 18.5 18.4 17.5 C19.5 15.6 21.1 13.8 21 11.2 C20.9 7.4 18.2 4.2 14 4.2 Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11 23.2 C12.8 23.5 15.2 23.5 17 23.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M14 1.6 L14 2.7 M4.2 11 L3 11 M25 11 L23.8 11 M6.4 5.2 L5.5 4.4 M21.6 5.2 L22.5 4.4" stroke="var(--amber)" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <p id="vision-text"></p>
+      </aside>
+    </section>
+
+    <!-- 01 News -->
+    <section class="section wrap reveal" id="news">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2 id="news-title">News</h2>
+        </div>
+        <p class="section-note" id="news-note"></p>
+      </div>
+
+      <ol class="news-list" id="news-list"></ol>
+
+      <div class="news-footer" id="news-footer" hidden>
+        <button type="button" class="text-toggle-btn" id="news-toggle" aria-expanded="false">
+          <span id="news-toggle-label">Show earlier news</span>
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+            <path d="M4 6 L8 10 L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 02 Publications -->
+    <section class="section wrap reveal" id="publications">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2 id="publications-title">Publications</h2>
+        </div>
+        <p class="section-note" id="publications-note"></p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" id="pub-filter-bar" role="tablist" aria-label="Filter publications by research area"></div>
+
+      <ol class="pub-list" id="pub-list"></ol>
+    </section>
+
+    <!-- 03 Experience -->
+    <section class="section wrap reveal" id="experience">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2 id="experience-title">Experience</h2>
+        </div>
+      </div>
+
+      <div id="experience-groups"></div>
+    </section>
+
+    <!-- 04 Honors & Services -->
+    <section class="section wrap reveal" id="honors-services">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h2 id="honors-services-title">Honors &amp; Services</h2>
+        </div>
+      </div>
+
+      <div class="two-col-editorial">
+        <div class="editorial-col" id="honors-col">
+          <h3 class="exp-subhead" id="honors-subhead">Honors &amp; Awards</h3>
+          <ul class="honors-list" id="honors-list"></ul>
+        </div>
+
+        <div class="editorial-col" id="services-col">
+          <h3 class="exp-subhead" id="services-subhead">Academic Services</h3>
+          <dl class="services-list" id="services-list"></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cyberpunk Neon Signal-Wave Footer -->
+  <footer class="site-footer" id="site-footer">
+    <canvas class="footer-tide-canvas" id="footer-tide-canvas" aria-hidden="true"></canvas>
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-kicker" id="footer-kicker">Nice to meet you!</p>
+          <button type="button" class="footer-email" id="footer-email-btn" data-copy="" aria-label="Copy email address"></button>
+          <p class="footer-sub" id="footer-sub"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links" id="footer-links"></div>
+        <div class="footer-meta">
+          <span id="footer-updated"></span>
+          <a class="back-top" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Paper Framework Diagrams -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+        <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close diagram preview">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+            <path d="M5 5 L15 15 M15 5 L5 15" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 先加载个人内容配置，再加载页面渲染与交互逻辑 -->
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
